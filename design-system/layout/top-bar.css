@@ -1,0 +1,90 @@
+/*
+ * KodNest Premium Build System
+ * Top Bar Component
+ * Left: Project name | Center: Progress indicator | Right: Status badge
+ */
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 var(--page-padding);
+  background-color: var(--color-background-white);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Project Name (Left) */
+.top-bar-project {
+  flex: 0 0 auto;
+  min-width: 200px;
+}
+
+.project-name {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: color 150ms ease-in-out;
+}
+
+.project-name:hover {
+  color: var(--color-accent);
+}
+
+/* Progress Indicator (Center) */
+.top-bar-progress {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+/* Status Badge (Right) */
+.top-bar-status {
+  flex: 0 0 auto;
+  min-width: 200px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Compact Top Bar */
+.top-bar-compact {
+  height: 48px;
+}
+
+/* Sticky Top Bar */
+.top-bar-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Top Bar with Logo */
+.top-bar-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-accent);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: var(--font-serif);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+}

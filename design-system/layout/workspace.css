@@ -1,0 +1,165 @@
+/*
+ * KodNest Premium Build System
+ * Primary Workspace Component
+ * Where the main product interaction happens
+ * Clean cards, predictable components, no crowding
+ */
+
+.workspace {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+/* Workspace Section */
+.workspace-section {
+  background-color: var(--color-background-white);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: var(--spacing-3);
+}
+
+.workspace-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-3);
+  padding-bottom: var(--spacing-2);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.workspace-section-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-normal);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.workspace-section-actions {
+  display: flex;
+  gap: var(--spacing-2);
+}
+
+/* Workspace Content */
+.workspace-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+/* Workspace Grid */
+.workspace-grid {
+  display: grid;
+  gap: var(--spacing-3);
+}
+
+.workspace-grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.workspace-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Workspace List */
+.workspace-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.workspace-list-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-2);
+  background-color: var(--color-background-white);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  transition: border-color 150ms ease-in-out;
+}
+
+.workspace-list-item:hover {
+  border-color: var(--color-text-secondary);
+}
+
+/* Workspace Empty State */
+.workspace-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-5);
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.workspace-empty-icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--spacing-3);
+  color: var(--color-border);
+}
+
+.workspace-empty-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-xl);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--spacing-1) 0;
+}
+
+.workspace-empty-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--spacing-3) 0;
+  max-width: var(--max-text-width);
+}
+
+/* Workspace Toolbar */
+.workspace-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-2);
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.workspace-toolbar-left,
+.workspace-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+/* Workspace Tabs */
+.workspace-tabs {
+  display: flex;
+  gap: var(--spacing-1);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--spacing-3);
+}
+
+.workspace-tab {
+  padding: var(--spacing-2) var(--spacing-3);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: color 150ms ease-in-out, border-color 150ms ease-in-out;
+}
+
+.workspace-tab:hover {
+  color: var(--color-text-primary);
+}
+
+.workspace-tab.active {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}

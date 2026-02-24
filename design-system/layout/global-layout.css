@@ -1,0 +1,173 @@
+/*
+ * KodNest Premium Build System
+ * Global Layout
+ * Every page: [Top Bar] -> [Context Header] -> [Primary Workspace + Secondary Panel] -> [Proof Footer]
+ */
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  min-height: 100vh;
+}
+
+/* App Container */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main Layout Container */
+.app-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 var(--page-padding);
+}
+
+/* Content Area (below top bar) */
+.app-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--spacing-3);
+  padding-bottom: var(--spacing-5);
+}
+
+/* Main Content Area (Workspace + Secondary Panel) */
+.main-content {
+  display: flex;
+  gap: var(--spacing-4);
+  flex: 1;
+}
+
+/* Primary Workspace (70%) */
+.primary-workspace {
+  flex: 0 0 var(--workspace-width);
+  max-width: var(--workspace-width);
+}
+
+/* Secondary Panel (30%) */
+.secondary-panel {
+  flex: 0 0 var(--secondary-panel-width);
+  max-width: var(--secondary-panel-width);
+}
+
+/* Responsive Layout */
+@media (max-width: 1024px) {
+  .main-content {
+    flex-direction: column;
+  }
+  
+  .primary-workspace,
+  .secondary-panel {
+    flex: 1 1 auto;
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+/* Utility: Container */
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--page-padding);
+  width: 100%;
+}
+
+/* Utility: Section */
+.section {
+  padding: var(--spacing-4) 0;
+}
+
+/* Utility: Divider */
+.divider {
+  height: 1px;
+  background-color: var(--color-border);
+  margin: var(--spacing-3) 0;
+  border: none;
+}
+
+/* Utility: Flex Helpers */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+/* Utility: Text Alignment */
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* Utility: Width */
+.w-full {
+  width: 100%;
+}
+
+.max-w-text {
+  max-width: var(--max-text-width);
+}

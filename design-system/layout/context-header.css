@@ -1,0 +1,111 @@
+/*
+ * KodNest Premium Build System
+ * Context Header Component
+ * Large serif headline, 1-line subtext, clear purpose, no hype language
+ */
+
+.context-header {
+  padding: var(--spacing-4) 0;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.context-header-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--spacing-2) 0;
+  letter-spacing: var(--letter-spacing-tight);
+  max-width: var(--max-text-width);
+}
+
+.context-header-subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-secondary);
+  margin: 0;
+  max-width: var(--max-text-width);
+}
+
+/* Context Header Variants */
+.context-header-compact {
+  padding: var(--spacing-3) 0;
+}
+
+.context-header-compact .context-header-title {
+  font-size: var(--font-size-3xl);
+}
+
+.context-header-compact .context-header-subtitle {
+  font-size: var(--font-size-base);
+}
+
+/* Context Header with Breadcrumbs */
+.context-header-breadcrumbs {
+  margin-bottom: var(--spacing-2);
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.breadcrumb-item {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 150ms ease-in-out;
+}
+
+.breadcrumb-item:hover {
+  color: var(--color-accent);
+}
+
+.breadcrumb-item-current {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.breadcrumb-separator {
+  color: var(--color-border);
+}
+
+/* Context Header with Actions */
+.context-header-with-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-3);
+}
+
+.context-header-with-actions .context-header-content {
+  flex: 1;
+}
+
+.context-header-actions {
+  display: flex;
+  gap: var(--spacing-2);
+  flex-shrink: 0;
+}
+
+/* Context Header Meta */
+.context-header-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  margin-top: var(--spacing-2);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.context-header-meta-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+}

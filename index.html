@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System</title>
+  <link rel="stylesheet" href="design-system/main.css">
+  <style>
+    /* Demo page specific styles */
+    .demo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--spacing-3);
+      margin-top: var(--spacing-3);
+    }
+    
+    .demo-section {
+      margin-bottom: var(--spacing-4);
+    }
+    
+    .demo-label {
+      font-family: var(--font-sans);
+      font-size: var(--font-size-sm);
+      color: var(--color-text-secondary);
+      margin-bottom: var(--spacing-2);
+      text-transform: uppercase;
+      letter-spacing: var(--letter-spacing-wider);
+    }
+    
+    .color-swatch {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-2);
+      padding: var(--spacing-2);
+      background-color: var(--color-background-white);
+      border: 1px solid var(--color-border);
+      border-radius: 4px;
+    }
+    
+    .color-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 4px;
+      border: 1px solid var(--color-border);
+    }
+    
+    .color-info {
+      font-family: var(--font-sans);
+      font-size: var(--font-size-sm);
+    }
+    
+    .color-name {
+      font-weight: var(--font-weight-medium);
+      color: var(--color-text-primary);
+    }
+    
+    .color-value {
+      color: var(--color-text-secondary);
+      font-family: var(--font-mono);
+      font-size: var(--font-size-xs);
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <!-- TOP BAR -->
+    <header class="top-bar top-bar-sticky">
+      <div class="top-bar-project">
+        <a href="#" class="project-name">KodNest Premium Build System</a>
+      </div>
+      <div class="top-bar-progress">
+        <span class="progress-text">Step 3 / 8</span>
+      </div>
+      <div class="top-bar-status">
+        <span class="badge badge-in-progress badge-dot">In Progress</span>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="app-container">
+      <div class="app-content">
+        
+        <!-- CONTEXT HEADER -->
+        <div class="context-header">
+          <h1 class="context-header-title">Design System</h1>
+          <p class="context-header-subtitle">A calm, intentional, and coherent design language for serious B2C products.</p>
+        </div>
+
+        <!-- WORKSPACE + SECONDARY PANEL -->
+        <div class="main-content">
+          
+          <!-- PRIMARY WORKSPACE -->
+          <main class="primary-workspace workspace">
+            
+            <!-- Color System Section -->
+            <section class="workspace-section">
+              <div class="workspace-section-header">
+                <h2 class="workspace-section-title">Color System</h2>
+              </div>
+              <div class="demo-grid">
+                <div class="color-swatch">
+                  <div class="color-box" style="background-color: #F7F6F3;"></div>
+                  <div class="color-info">
+                    <div class="color-name">Background</div>
+                    <div class="color-value">#F7F6F3</div>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div class="color-box" style="background-color: #111111;"></div>
+                  <div class="color-info">
+                    <div class="color-name">Primary Text</div>
+                    <div class="color-value">#111111</div>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div class="color-box" style="background-color: #8B0000;"></div>
+                  <div class="color-info">
+                    <div class="color-name">Accent</div>
+                    <div class="color-value">#8B0000</div>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div class="color-box" style="background-color: #666666;"></div>
+                  <div class="color-info">
+                    <div class="color-name">Secondary Text</div>
+                    <div class="color-value">#666666</div>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div class="color-box" style="background-color: #2D5A3D;"></div>
+                  <div class="color-info">
+                    <div class="color-name">Success</div>
+                    <div class="color-value">#2D5A3D</div>
+                  </div>
+                </div>
+                <div class="color-swatch">
+                  <div class="color-box" style="background-color: #B8860B;"></div>
+                  <div class="color-info">
+                    <div class="color-name">Warning</div>
+                    <div class="color-value">#B8860B</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Typography Section -->
+            <section class="workspace-section">
+              <div class="workspace-section-header">
+                <h2 class="workspace-section-title">Typography</h2>
+              </div>
+              <div class="workspace-content">
+                <div class="demo-section">
+                  <div class="demo-label">Heading 1</div>
+                  <h1 class="heading-1">The quick brown fox</h1>
+                </div>
+                <div class="demo-section">
+                  <div class="demo-label">Heading 2</div>
+                  <h2 class="heading-2">The quick brown fox</h2>
+                </div>
+                <div class="demo-section">
+                  <div class="demo-label">Heading 3</div>
+                  <h3 class="heading-3">The quick brown fox</h3>
+                </div>
+                <div class="demo-section">
+                  <div class="demo-label">Body Text</div>
+                  <p class="body-text">The quick brown fox jumps over the lazy dog. This is body text with a comfortable line height for reading. The max-width for text blocks is 720px to ensure optimal readability.</p>
+                </div>
+                <div class="demo-section">
+                  <div class="demo-label">Caption</div>
+                  <p class="caption">Caption text for labels and metadata</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Buttons Section -->
+            <section class="workspace-section">
+              <div class="workspace-section-header">
+                <h2 class="workspace-section-title">Buttons</h2>
+              </div>
+              <div class="workspace-content">
+                <div class="demo-section">
+                  <div class="demo-label">Primary Button</div>
+                  <button class="btn btn-primary">Primary Action</button>
+                </div>
+                <div class="demo-section">
+                  <div class="demo-label">Secondary Button</div>
+                  <button class="btn btn-secondary">Secondary Action</button>
+                </div>
+                <div class="demo-section">
+                  <div class="demo-label">Tertiary Button</div>
+                  <button class="btn btn-tertiary">Tertiary Action</button>
+                </div>
+                <div class="demo-section">
+                  <div class="demo-label">Button Sizes</div>
+                  <div class="btn-group">
+                    <button class="btn btn-primary btn-sm">Small</button>
+                    <button class="btn btn-primary">Default</button>
+                    <button class="btn btn-primary btn-lg">Large</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Form Elements Section -->
+            <section class="workspace-section">
+              <div class="workspace-section-header">
+                <h2 class="workspace-section-title">Form Elements</h2>
+              </div>
+              <div class="workspace-content">
+                <div class="form-group">
+                  <label class="label label-required">Text Input</label>
+                  <input type="text" class="input" placeholder="Enter your text here">
+                </div>
+                <div class="form-group">
+                  <label class="label">Textarea</label>
+                  <textarea class="input textarea" placeholder="Enter longer text here"></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="label">Select</label>
+                  <select class="input select">
+                    <option>Option 1</option>
+                    <option>Option 2</option>
+                    <option>Option 3</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="checkbox">
+                    <input type="checkbox">
+                    <span>Checkbox option</span>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <!-- Cards Section -->
+            <section class="workspace-section">
+              <div class="workspace-section-header">
+                <h2 class="workspace-section-title">Cards</h2>
+              </div>
+              <div class="workspace-content">
+                <div class="card">
+                  <div class="card-header">
+                    <h3 class="card-title">Card Title</h3>
+                    <p class="card-subtitle">Card subtitle description</p>
+                  </div>
+                  <div class="card-content">
+                    <p>This is the card content area. Cards have subtle borders, no drop shadows, and balanced padding. They provide a clean container for related content.</p>
+                  </div>
+                  <div class="card-footer">
+                    <button class="btn btn-secondary">Cancel</button>
+                    <button class="btn btn-primary">Confirm</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Error State Demo -->
+            <section class="workspace-section">
+              <div class="workspace-section-header">
+                <h2 class="workspace-section-title">Error State</h2>
+              </div>
+              <div class="error-alert">
+                <div class="error-alert-content">
+                  <h4 class="error-alert-title">Connection failed</h4>
+                  <p class="error-alert-message">Unable to connect to the build server.</p>
+                  <p class="error-alert-solution"><strong>How to fix:</strong> Check your internet connection and try again. If the problem persists, the server may be temporarily unavailable.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Empty State Demo -->
+            <section class="workspace-section">
+              <div class="workspace-section-header">
+                <h2 class="workspace-section-title">Empty State</h2>
+              </div>
+              <div class="empty-state empty-state-compact">
+                <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2.586a1 1 0 00-.707.293l-2.414 2.414a1 1 0 01-.707.293h-3.172a1 1 0 01-.707-.293l-2.414-2.414A1 1 0 006.586 13H4"/>
+                </svg>
+                <h3 class="empty-state-title">No builds yet</h3>
+                <p class="empty-state-description">Start your first build to see results here.</p>
+                <div class="empty-state-action">
+                  <button class="btn btn-primary">Start Build</button>
+                </div>
+              </div>
+            </section>
+
+          </main>
+
+          <!-- SECONDARY PANEL -->
+          <aside class="secondary-panel">
+            
+            <!-- Step Explanation -->
+            <div class="panel-section">
+              <div class="step-explanation">
+                <span class="step-number">3</span>
+                <h3 class="step-title">Review Components</h3>
+                <p class="step-description">Verify that all design system components render correctly and match the specifications.</p>
+              </div>
+            </div>
+
+            <!-- Copyable Prompt Box -->
+            <div class="panel-section">
+              <div class="panel-section-header">
+                <h4 class="panel-section-title">Build Prompt</h4>
+                <p class="panel-section-description">Copy this prompt to generate the next component.</p>
+              </div>
+              <div class="prompt-container">
+                <div class="prompt-box">
+Create a navigation component with the following specifications:
+- Horizontal layout with logo on the left
+- Navigation links centered
+- User menu on the right
+- Responsive mobile menu
+- Use design system tokens
+                </div>
+                <button class="btn btn-secondary btn-sm prompt-copy-btn">Copy</button>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="panel-section">
+              <div class="panel-section-header">
+                <h4 class="panel-section-title">Actions</h4>
+              </div>
+              <div class="action-buttons">
+                <button class="btn btn-primary btn-full">Build in Lovable</button>
+                <div class="feedback-buttons">
+                  <button class="btn feedback-btn-success">It Worked</button>
+                  <button class="btn feedback-btn-error">Error</button>
+                </div>
+                <button class="btn btn-tertiary btn-full">Add Screenshot</button>
+              </div>
+            </div>
+
+            <!-- Info Box -->
+            <div class="panel-info">
+              <h5 class="panel-info-title">Tip</h5>
+              <p class="panel-info-text">Use the Copy button to grab the prompt, then paste it into your build tool.</p>
+            </div>
+
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROOF FOOTER -->
+    <footer class="proof-footer">
+      <div class="proof-footer-container">
+        <div class="proof-footer-header">
+          <h3 class="proof-footer-title">Build Checklist</h3>
+          <span class="proof-footer-progress">1 / 4 completed</span>
+        </div>
+        <div class="proof-checklist">
+          <div class="proof-checklist-item completed">
+            <input type="checkbox" class="proof-checkbox" checked>
+            <div class="proof-checklist-content">
+              <label class="proof-checklist-label">UI Built</label>
+              <textarea class="proof-checklist-input" rows="2" placeholder="Add proof notes...">All components rendered correctly</textarea>
+            </div>
+          </div>
+          <div class="proof-checklist-item">
+            <input type="checkbox" class="proof-checkbox">
+            <div class="proof-checklist-content">
+              <label class="proof-checklist-label">Logic Working</label>
+              <textarea class="proof-checklist-input" rows="2" placeholder="Add proof notes..."></textarea>
+            </div>
+          </div>
+          <div class="proof-checklist-item">
+            <input type="checkbox" class="proof-checkbox">
+            <div class="proof-checklist-content">
+              <label class="proof-checklist-label">Test Passed</label>
+              <textarea class="proof-checklist-input" rows="2" placeholder="Add proof notes..."></textarea>
+            </div>
+          </div>
+          <div class="proof-checklist-item">
+            <input type="checkbox" class="proof-checkbox">
+            <div class="proof-checklist-content">
+              <label class="proof-checklist-label">Deployed</label>
+              <textarea class="proof-checklist-input" rows="2" placeholder="Add proof notes..."></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Simple copy functionality for demo
+    document.querySelector('.prompt-copy-btn').addEventListener('click', function() {
+      const promptText = document.querySelector('.prompt-box').textContent;
+      navigator.clipboard.writeText(promptText).then(() => {
+        this.textContent = 'Copied!';
+        setTimeout(() => {
+          this.textContent = 'Copy';
+        }, 2000);
+      });
+    });
+
+    // Checkbox interaction for demo
+    document.querySelectorAll('.proof-checkbox').forEach(checkbox => {
+      checkbox.addEventListener('change', function() {
+        this.closest('.proof-checklist-item').classList.toggle('completed', this.checked);
+        updateProgress();
+      });
+    });
+
+    function updateProgress() {
+      const total = document.querySelectorAll('.proof-checkbox').length;
+      const checked = document.querySelectorAll('.proof-checkbox:checked').length;
+      document.querySelector('.proof-footer-progress').textContent = `${checked} / ${total} completed`;
+    }
+  </script>
+</body>
+</html>

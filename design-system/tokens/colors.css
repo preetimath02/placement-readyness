@@ -1,0 +1,32 @@
+/*
+ * KodNest Premium Build System
+ * Color Tokens
+ * Maximum 4 colors across entire system
+ */
+
+:root {
+  /* Primary Colors */
+  --color-background: #F7F6F3;
+  --color-background-white: #FFFFFF;
+  --color-text-primary: #111111;
+  --color-text-secondary: #666666;
+  --color-accent: #8B0000;
+  --color-accent-hover: #6B0000;
+  
+  /* Semantic Colors */
+  --color-success: #2D5A3D;
+  --color-warning: #B8860B;
+  --color-error: #8B0000;
+  
+  /* Border & Divider */
+  --color-border: #E5E5E5;
+  --color-border-light: #F0F0F0;
+  
+  /* Status Badge Colors */
+  --color-status-not-started: #666666;
+  --color-status-in-progress: #B8860B;
+  --color-status-shipped: #2D5A3D;
+  
+  /* Overlay */
+  --color-overlay: rgba(0, 0, 0, 0.04);
+}
